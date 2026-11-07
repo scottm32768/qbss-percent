@@ -7,12 +7,18 @@
 -- Formula:
 --   percent = wlan.qbss.cu * 100 / 255
 
+set_plugin_info({
+    version = "1.0.1",
+    author = "Scott McDermott",
+    description = "Displays QBSS channel utilization as a percentage.",
+    repository = "https://github.com/scottm32768/qbss-percent"
+})
+
 local qbss_cu_percent_proto = Proto("qbss_cu_percent", "QBSS CU Percent")
 
-local f_cu_percent = ProtoField.float(
+local f_cu_percent = ProtoField.double(
     "qbss_cu.percent",
     "QBSS Channel Utilization Percent",
-    base.NONE
 )
 
 local f_cu_percent_text = ProtoField.string(
