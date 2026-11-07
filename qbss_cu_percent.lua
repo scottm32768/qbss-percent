@@ -18,7 +18,7 @@ local qbss_cu_percent_proto = Proto("qbss_cu_percent", "QBSS CU Percent")
 
 local f_cu_percent = ProtoField.double(
     "qbss_cu.percent",
-    "QBSS Channel Utilization Percent",
+    "QBSS Channel Utilization Percent"
 )
 
 local f_cu_percent_text = ProtoField.string(
